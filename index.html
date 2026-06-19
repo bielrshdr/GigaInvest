@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Giga Invest</title>
+
+<link rel="icon" type="image/png" href="favicon.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<script>
+function toggleMenu() {
+    document.getElementById("menu").classList.toggle("active");
+}
+</script>
+
+<body>
+
+<div class="market-animation">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<header>
+
+    <div class="logo">
+     <img src="logo-giga-invest.png" alt="Giga Invest">
+    </div>
+
+    <button class="menu-toggle" onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <nav id="menu">
+        <a href="#inicio" onclick="toggleMenu()">Início</a>
+        <a href="#ebooks" onclick="toggleMenu()">E-books</a>
+        <a href="#beneficios" onclick="toggleMenu()">Benefícios</a>
+        <a href="#faq" onclick="toggleMenu()">FAQ</a>
+    </nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+    <div class="hero-text">
+
+        <div class="hero-badge">
+            📈 A MAIOR BIBLIOTECA DE EBOOKS DE INVESTIMENTOS
+        </div>
+
+        <h1>
+            Invista Hoje.
+            <span>Construa o Amanhã.</span>
+        </h1>
+
+        <p>
+            Aprenda ações, dividendos, fundos imobiliários e renda passiva através dos melhores eBooks do mercado.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#ebooks" class="btn">Ver E-books</a>
+            <a href="#beneficios" class="btn btn-outline">Saiba Mais</a>
+        </div>
+
+    </div>
+
+    <img src="logo-giga-invest.png" alt="Giga Invest" class="hero-logo">
+
+</section>
+
+<section class="stats">
+
+    <div>
+        <h2>10K+</h2>
+        <p>Leitores</p>
+    </div>
+
+    <div>
+        <h2>25+</h2>
+        <p>E-books</p>
+    </div>
+
+    <div>
+        <h2>98%</h2>
+        <p>Satisfação</p>
+    </div>
+
+    <div>
+        <h2>24h</h2>
+        <p>Entrega Digital</p>
+    </div>
+
+</section>
+
+<h2 class="section-title" id="ebooks">
+    Nossos E-books
+</h2>
+
+<section class="produtos">
+
+    <div class="card">
+
+        <a href="produto-guia.html">
+            <img src="ebook1.jpg" alt="Guia Completo de Investimentos">
+        </a>
+
+        <div class="card-content">
+
+            <h3>Guia Completo de Investimentos</h3>
+
+            <p>
+                Aprenda do básico ao avançado sobre investimentos,
+                renda fixa, ações, fundos imobiliários, dividendos,
+                gestão financeira e construção de patrimônio.
+            </p>
+
+            <div class="price">R$ 39,90</div>
+
+            <a href="produto-guia.html" class="buy-btn">
+                Ver Detalhes
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="beneficios" id="beneficios">
+
+    <h2 class="section-title">
+        Por que escolher a Giga Invest?
+    </h2>
+
+    <div class="beneficios-grid">
+
+        <div class="beneficio">
+            <h3>📚 Conteúdo Atualizado</h3>
+            <p>Materiais desenvolvidos com foco no mercado atual.</p>
+        </div>
+
+        <div class="beneficio">
+            <h3>💰 Investimento Inteligente</h3>
+            <p>Estratégias para crescimento patrimonial.</p>
+        </div>
+
+        <div class="beneficio">
+            <h3>📈 Aplicação Imediata</h3>
+            <p>Conteúdo prático e direto ao ponto.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="faq" id="faq">
+
+    <h2 class="section-title">
+        Perguntas Frequentes
+    </h2>
+
+    <div class="faq-item">
+        <h3>Os eBooks são para iniciantes?</h3>
+        <p>Sim, temos eBooks para todos os tipos, Iniciante, 
+           Intermediário e Avançado</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>Recebo imediatamente?</h3>
+        <p>Sim, o acesso é liberado após a compra.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>Posso acessar pelo celular?</h3>
+        <p>Sim, funciona em celular, tablet e computador.</p>
+    </div>
+
+</section>
+
+<footer>
+
+    <h2>GIGA INVEST</h2>
+
+    <p>Invista Hoje. Construa o Amanhã.</p>
+
+    <p>© 2026 Giga Invest - Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
